@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://shakedflorentin.github.io/trip-planner/sitemap.xml
